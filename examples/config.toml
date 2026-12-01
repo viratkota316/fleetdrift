@@ -1,0 +1,47 @@
+# fleetdrift example config. Copy to ~/.config/fleetdrift/config.toml and edit.
+# Hosts are reached with your normal ssh setup (keys, aliases and ports from ~/.ssh/config).
+
+# Optional: where state lives (defaults under $XDG_STATE_HOME/fleetdrift or ~/.local/state/fleetdrift)
+# baseline = "/path/to/baseline.json"
+# log = "/path/to/findings.jsonl"
+
+[notify]
+# Any program; the alert text is appended as its last argument.
+# The text is limited to letters, digits and - _ . : = [ ] so it is safe to pass through ssh or a shell.
+# Example, ntfy push (the alert arrives as $1):
+# command = ["sh", "-c", "curl -s -d \"$1\" https://ntfy.sh/YOUR-PRIVATE-TOPIC >/dev/null", "_"]
+command = []
+min_severity = "medium"   # low | medium | high
+
+[[host]]
+name = "web1"
+kind = "linux"
+ssh = "web1"                         # an alias from ~/.ssh/config, or user@host
+secret_paths = ["~/app/secrets"]
+canary_marker = "canary-"            # count authorized_keys lines containing this marker
+
+[[host]]
+name = "nas"
+kind = "linux"
+ssh = "admin@192.0.2.10"
+ssh_args = ["-p", "2222"]
+[[host.extra]]
+name = "nginx-conf"
+command = "sha256sum /etc/nginx/nginx.conf | cut -c1-16"
+
+[[host]]
+name = "office-pc"
+kind = "windows"                     # needs OpenSSH Server on Windows; probes run in PowerShell
+ssh = "office-pc"
+firewall_rule_match = "OpenSSH|Remote Desktop"
+
+[[host]]
+name = "office-pc-wsl"
+kind = "wsl"                         # runs inside WSL through the Windows host's sshd (wsl -u root)
+ssh = "office-pc"
+
+[[host]]
+name = "laptop"
+kind = "macos"                       # no ssh = probe this machine locally
+secret_paths = ["~/.ssh"]
+secret_names = ["id_*", "*.pem", ".env"]

@@ -1,0 +1,219 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "bom-ref": "tls:www.vbottechnologies.com",
+      "cryptoProperties": {
+        "assetType": "protocol",
+        "protocolProperties": {
+          "cipherSuites": [
+            {
+              "name": "key exchange X25519MLKEM768"
+            }
+          ],
+          "type": "tls",
+          "version": "1.3"
+        }
+      },
+      "name": "TLS www.vbottechnologies.com",
+      "properties": [
+        {
+          "name": "fleetdrift:kex-group",
+          "value": "X25519MLKEM768"
+        },
+        {
+          "name": "fleetdrift:kex-quantum",
+          "value": "quantum-safe"
+        },
+        {
+          "name": "fleetdrift:signature",
+          "value": "ecdsa_secp256r1_sha256"
+        },
+        {
+          "name": "fleetdrift:signature-quantum",
+          "value": "quantum-vulnerable"
+        },
+        {
+          "name": "fleetdrift:cert-key",
+          "value": "id-ecPublicKey 256"
+        },
+        {
+          "name": "fleetdrift:issuer",
+          "value": "C=US, O=Google Trust Services, CN=WE1"
+        },
+        {
+          "name": "fleetdrift:not-after",
+          "value": "Mar  1 05:30:14 2027 GMT"
+        }
+      ],
+      "type": "cryptographic-asset"
+    },
+    {
+      "bom-ref": "tls:polycloud.in",
+      "cryptoProperties": {
+        "assetType": "protocol",
+        "protocolProperties": {
+          "cipherSuites": [
+            {
+              "name": "key exchange X25519MLKEM768"
+            }
+          ],
+          "type": "tls",
+          "version": "1.3"
+        }
+      },
+      "name": "TLS polycloud.in",
+      "properties": [
+        {
+          "name": "fleetdrift:kex-group",
+          "value": "X25519MLKEM768"
+        },
+        {
+          "name": "fleetdrift:kex-quantum",
+          "value": "quantum-safe"
+        },
+        {
+          "name": "fleetdrift:signature",
+          "value": "rsa_pss_rsae_sha256"
+        },
+        {
+          "name": "fleetdrift:signature-quantum",
+          "value": "quantum-vulnerable"
+        },
+        {
+          "name": "fleetdrift:cert-key",
+          "value": "rsaEncryption 2048"
+        },
+        {
+          "name": "fleetdrift:issuer",
+          "value": "C=US, O=Let's Encrypt, CN=YR2"
+        },
+        {
+          "name": "fleetdrift:not-after",
+          "value": "Jan 15 21:55:26 2027 GMT"
+        }
+      ],
+      "type": "cryptographic-asset"
+    },
+    {
+      "bom-ref": "tls:cloudflare.com",
+      "cryptoProperties": {
+        "assetType": "protocol",
+        "protocolProperties": {
+          "cipherSuites": [
+            {
+              "name": "key exchange X25519MLKEM768"
+            }
+          ],
+          "type": "tls",
+          "version": "1.3"
+        }
+      },
+      "name": "TLS cloudflare.com",
+      "properties": [
+        {
+          "name": "fleetdrift:kex-group",
+          "value": "X25519MLKEM768"
+        },
+        {
+          "name": "fleetdrift:kex-quantum",
+          "value": "quantum-safe"
+        },
+        {
+          "name": "fleetdrift:signature",
+          "value": "ecdsa_secp256r1_sha256"
+        },
+        {
+          "name": "fleetdrift:signature-quantum",
+          "value": "quantum-vulnerable"
+        },
+        {
+          "name": "fleetdrift:cert-key",
+          "value": "id-ecPublicKey 256"
+        },
+        {
+          "name": "fleetdrift:issuer",
+          "value": "C=US, O=Google Trust Services, CN=WE1"
+        },
+        {
+          "name": "fleetdrift:not-after",
+          "value": "Feb  1 23:47:08 2027 GMT"
+        }
+      ],
+      "type": "cryptographic-asset"
+    },
+    {
+      "bom-ref": "tls:github.com",
+      "cryptoProperties": {
+        "assetType": "protocol",
+        "protocolProperties": {
+          "cipherSuites": [
+            {
+              "name": "key exchange X25519"
+            }
+          ],
+          "type": "tls",
+          "version": "1.3"
+        }
+      },
+      "name": "TLS github.com",
+      "properties": [
+        {
+          "name": "fleetdrift:kex-group",
+          "value": "X25519"
+        },
+        {
+          "name": "fleetdrift:kex-quantum",
+          "value": "quantum-vulnerable"
+        },
+        {
+          "name": "fleetdrift:signature",
+          "value": "ecdsa_secp256r1_sha256"
+        },
+        {
+          "name": "fleetdrift:signature-quantum",
+          "value": "quantum-vulnerable"
+        },
+        {
+          "name": "fleetdrift:cert-key",
+          "value": "id-ecPublicKey 256"
+        },
+        {
+          "name": "fleetdrift:issuer",
+          "value": "C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36"
+        },
+        {
+          "name": "fleetdrift:not-after",
+          "value": "Jan 27 23:59:59 2027 GMT"
+        }
+      ],
+      "type": "cryptographic-asset"
+    },
+    {
+      "bom-ref": "ssh-client:kex",
+      "cryptoProperties": {
+        "assetType": "protocol",
+        "protocolProperties": {
+          "type": "ssh"
+        }
+      },
+      "name": "OpenSSH client key exchange (post-quantum algorithms supported)",
+      "properties": [],
+      "type": "cryptographic-asset"
+    }
+  ],
+  "metadata": {
+    "timestamp": "2026-12-01T07:03:10Z",
+    "tools": {
+      "components": [
+        {
+          "name": "fleetdrift",
+          "type": "application",
+          "version": "0.1.0"
+        }
+      ]
+    }
+  },
+  "specVersion": "1.6",
+  "version": 1
+}

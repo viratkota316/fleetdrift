@@ -1,0 +1,15 @@
+[package]
+name = "fleetdrift"
+version = "0.1.0"
+edition = "2021"
+description = "Read-only security drift detection for small fleets of Linux, macOS, Windows and WSL machines over SSH"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/viratkota316/fleetdrift"
+readme = "README.md"
+keywords = ["security", "ssh", "drift", "post-quantum", "audit"]
+categories = ["command-line-utilities"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
