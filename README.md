@@ -92,6 +92,9 @@ pipelines leak secrets through mutable actions and injected expressions.
 
 ## Post-quantum readiness
 
+> No install needed for a single website: the free web check at https://www.vbottechnologies.com/check tests one
+> public domain's key exchange, and https://www.vbottechnologies.com/pq-tracker benchmarks 2,200+ Indian organisations.
+
 `fleetdrift --crypto [--cbom FILE] HOST[:PORT]...` answers the two quantum questions separately:
 
 - **Key exchange (confidentiality, urgent):** does the endpoint negotiate hybrid **X25519MLKEM768**? If not,
